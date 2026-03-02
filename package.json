@@ -1,0 +1,37 @@
+{
+  "name": "agent-swarm",
+  "version": "1.0.0",
+  "description": "AI Agent Swarm Cluster - 构建完整的 AI 研发团队",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "cli": "tsx src/cli/index.ts",
+    "agent": "tsx src/cli/index.ts agent",
+    "task": "tsx src/cli/index.ts task",
+    "swarm": "tsx src/cli/index.ts swarm"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "inquirer": "^9.2.15",
+    "uuid": "^9.0.1",
+    "ws": "^8.18.3",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^9.0.8",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
